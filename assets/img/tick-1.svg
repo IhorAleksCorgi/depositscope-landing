@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="5.35768" height="5" viewBox="0 0 5.35768 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Tick">
+<ellipse cx="2.67884" cy="2.5" rx="2.67884" ry="2.5" fill="white"/>
+<mask id="stroke0_0_12" fill="white">
+<path d="M5.35768 2.5C5.35768 3.88071 4.15832 5 2.67884 5C1.19936 5 0 3.88071 0 2.5C0 1.11929 1.19936 0 2.67884 0C4.15832 0 5.35768 1.11929 5.35768 2.5Z"/>
+</mask>
+<ellipse cx="2.67884" cy="2.5" rx="2.67884" ry="2.5" stroke-width="2" stroke="white" mask="url(#stroke0_0_12)"/>
+</g>
+</svg>

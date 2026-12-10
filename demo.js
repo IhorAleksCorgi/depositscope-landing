@@ -127,6 +127,29 @@
   };
   var FALLBACK = "Could not send the request. Try again, or write to hello@depositscope.com.";
 
+  /* Одна відправка заявки на весь сайт: і вікно «Book a demo», і форма
+   * «Talk to the team» внизу головної ходять сюди. Друга копія fetch
+   * розійшлася б із першою в обробці помилок (правило 14 у Lens). */
+  function send(payload) {
+    return fetch(API + "/v1/demo/request", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function (r) {
+      return r.json().then(function (b) { return { ok: r.ok, body: b }; });
+    }).then(function (res) {
+      if (!res.ok) {
+        var d = res.body && res.body.detail;
+        throw { shown: (d && d.code && EN[d.code]) || FALLBACK };
+      }
+      return true;
+    }).catch(function (e2) {
+      // Мережева помилка браузера («Failed to fetch», «Load failed»…) — це
+      // текст для розробника, а не для людини: показуємо лише свої.
+      throw { shown: (e2 && e2.shown) || FALLBACK };
+    });
+  }
+  window.DSDemo = { send: send };
+
   function ready(fn) {
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn);
     else fn();
@@ -146,7 +169,7 @@
 
     function fail(text) { err.textContent = text; err.hidden = false; }
 
-    function open(src) {
+    function open(src, prefill) {
       source = src || "";
       lastFocus = document.activeElement;
       $("demoFormWrap").hidden = false;
@@ -154,8 +177,10 @@
       err.hidden = true;
       back.hidden = false;
       document.body.style.overflow = "hidden";
+      if (prefill && prefill.email) $("dEmail").value = prefill.email;
       try { $("dName").focus(); } catch (e) { /* ігноруємо */ }
     }
+    window.DSDemo.open = open;
 
     function close() {
       back.hidden = true;
@@ -194,27 +219,16 @@
       }
       var btn = $("demoGo");
       btn.disabled = true;
-      fetch(API + "/v1/demo/request", {
-        method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({
-          name: v("dName"), email: v("dEmail"), phone: v("dPhone") || null, company: v("dCompany"),
-          position: v("dPosition") || null, message: v("dMessage") || null,
-          source: source || null, website: $("dWebsite").value || null
-        })
-      }).then(function (r) {
-        return r.json().then(function (b) { return { ok: r.ok, body: b }; });
-      }).then(function (res) {
-        if (!res.ok) {
-          var d = res.body && res.body.detail;
-          throw { shown: (d && d.code && EN[d.code]) || FALLBACK };
-        }
+      send({
+        name: v("dName"), email: v("dEmail"), phone: v("dPhone") || null, company: v("dCompany"),
+        position: v("dPosition") || null, message: v("dMessage") || null,
+        source: source || null, website: $("dWebsite").value || null
+      }).then(function () {
         form.reset();
         $("demoFormWrap").hidden = true;
         $("demoDone").hidden = false;
       }).catch(function (e2) {
-        // Мережева помилка браузера («Failed to fetch», «Load failed»…) — це
-        // текст для розробника, а не для людини: показуємо лише свої.
-        fail((e2 && e2.shown) || FALLBACK);
+        fail(e2.shown);
       }).then(function () { btn.disabled = false; });
     });
   });

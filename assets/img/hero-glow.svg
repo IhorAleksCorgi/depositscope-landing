@@ -1,0 +1,33 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="386" height="210" viewBox="0 0 386 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 48095813" opacity="0.56">
+<mask id="mask0_0_458" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="386" height="210">
+<g id="Frame 1000004445">
+<circle id="Ellipse 21564" cx="143" cy="114" r="2" fill="white"/>
+<circle id="Ellipse 21571" cx="258" cy="75" r="2" fill="white"/>
+<circle id="Ellipse 21572" cx="282" cy="142" r="2" fill="white"/>
+<circle id="Ellipse 21573" cx="213" cy="146" r="2" fill="white"/>
+<circle id="Ellipse 21574" cx="355" cy="134" r="2" fill="white"/>
+<circle id="Ellipse 21575" cx="194" cy="89" r="2" fill="white"/>
+<circle id="Ellipse 21576" cx="236" cy="111" r="2" fill="white"/>
+<circle id="Ellipse 21581" cx="358" cy="67" r="2" fill="white"/>
+<circle id="Ellipse 21565" cx="124" cy="146" r="2" fill="white"/>
+<circle id="Ellipse 21580" cx="317" cy="89" r="2" fill="white"/>
+<circle id="Ellipse 21582" cx="356" cy="114" r="2" fill="white"/>
+<circle id="Ellipse 21568" cx="108" cy="102" r="2" fill="white"/>
+<circle id="Ellipse 21570" cx="176" cy="133" r="2" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_0_458)">
+<g id="Ellipse 21580_2" filter="url(#filter0_f_0_458)">
+<ellipse cx="176.348" cy="103.692" rx="209.5" ry="35.5" fill="#3C95F3"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_458" x="-77.1523" y="24.1919" width="507" height="159" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="22" result="effect1_foregroundBlur_0_458"/>
+</filter>
+</defs>
+</svg>
