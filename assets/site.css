@@ -921,3 +921,6 @@ button { font: inherit; color: inherit; }
   .sol-hero-art, .data-card { order: 2; }
   .sol-hero.wide .sol-hero-art { order: 0; }
 }
+/* «DepositScope» — одне слово: gap флекса не має розривати його на дві частини */
+.logo em { margin-left: -9px; }
+.app-brand em { margin-left: -8px; }
