@@ -1,0 +1,35 @@
+# DepositScope
+
+> On-chain wallet intelligence for platforms that take crypto deposits — crypto casinos, exchanges, wallets and prediction markets. Send a user's wallet address at their first deposit and get a verdict in seconds: how much the user is worth (VIP score), whether to trust them (risk level) and where else their money goes (gambling and platform footprint).
+
+DepositScope reads public on-chain data only: you send a wallet address and, optionally, your own user ID — no names, emails or documents. Networks covered: TRON, Ethereum, BNB Chain and Solana (stablecoins and native coins). Every verdict lists the networks and assets it was built on and says plainly what it did not read.
+
+Key facts:
+
+- Verdict at first deposit: VIP score and risk level are computed independently, usually in under 5 seconds.
+- Exchange-funded deposits are not profiled as the player: if a deposit comes from an exchange hot wallet, the verdict says the source is unattributable instead of scoring the exchange.
+- Gambling footprint: which other casinos a wallet deposits into, based on a labels database of casino, exchange and payment-processor addresses.
+- Also: bonus-hunter and multi-account flags, withdrawal risk before payout, share of wallet, churn-to-competitor alerts, batch audit of an existing player base.
+- Not an AML/KYT replacement: AML tools ask whether money is dirty; DepositScope answers who the user is. The two work side by side.
+- Integration: REST API and webhooks, Telegram alerts and a web dashboard. No integration is needed to start — paste wallets into the dashboard.
+- Pricing (EUR, monthly): Starter €490 (300 new users checked / month), Growth €1,190 (1,500), Scale €2,990 (6,000); Enterprise by agreement. Every plan has the full engine — plans differ only in volume. A plan limit never blocks a verdict at the moment of a deposit. 10 free verdicts to start, no card. Database audit: €0.15 per address, from Growth.
+
+## Product
+
+- [Home](https://depositscope.com/): what DepositScope does and how a verdict works
+- [Pricing](https://depositscope.com/pricing.html): plans, volumes, what every plan includes, billing FAQ
+- [API documentation](https://app.depositscope.com/api-docs): endpoints, verdict fields, address roles, webhooks
+
+## Solutions
+
+- [Crypto casinos](https://depositscope.com/casinos.html): VIP score, bonus-hunter flags and gambling footprint from any player wallet
+- [Exchanges](https://depositscope.com/exchanges.html): a new user's real capital, trading history and risk before their first trade
+- [Wallets & fintech](https://depositscope.com/wallets.html): a user's real value and risk from their address, without KYC friction
+- [Prediction markets](https://depositscope.com/prediction-markets.html): real traders vs farmed accounts, linked accounts, most valuable traders
+
+## Company
+
+- [Privacy Policy](https://depositscope.com/privacy.html)
+- [Terms of Service](https://depositscope.com/terms.html)
+- Contact: hello@depositscope.com
+- [X](https://x.com/Depositscope) · [LinkedIn](https://www.linkedin.com/company/depositscope)

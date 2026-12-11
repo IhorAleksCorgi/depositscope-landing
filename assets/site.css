@@ -2,7 +2,7 @@
    Токени — з Variables макета; імена збережено, щоб звіряти з Figma без перекладу.
    Сітка: кадр 1440, контент 1280 (поля 80), HUD-лінії по краях контенту. */
 
-@import url("https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&family=Doto:wght@900&family=Geologica:wght@200;500&display=swap");
+/* Шрифти — <link> у <head> (tools/seo.py): @import у CSS тягнув їх третім кроком ланцюжка. */
 
 :root {
   --bg-page: #040406;

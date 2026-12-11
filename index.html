@@ -20,8 +20,179 @@
 <meta property="og:image:alt" content="DepositScope — know who's behind every crypto deposit">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Depositscope">
-<link rel="preload" href="/assets/img/laptop.png" as="image">
-<link rel="stylesheet" href="/assets/site.css?v=19">
+<link rel="preload" href="/assets/img/laptop.webp" as="image">
+<!-- seo -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&amp;family=Geist+Mono:wght@400;500&amp;family=Doto:wght@900&amp;family=Geologica:wght@200;500&amp;display=swap">
+<meta name="twitter:title" content="DepositScope — Know who&#x27;s behind every crypto deposit">
+<meta name="twitter:description" content="On-chain wallet intelligence for platforms that take crypto deposits. A user's real value, risk and where else their money goes — from the first deposit, in seconds.">
+<meta name="twitter:image" content="https://depositscope.com/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://depositscope.com/#org",
+   "name": "DepositScope",
+   "url": "https://depositscope.com/",
+   "logo": "https://depositscope.com/apple-touch-icon.png",
+   "email": "hello@depositscope.com",
+   "description": "On-chain wallet intelligence for platforms that take crypto deposits: a user's real value, risk and where else their money goes, from the first deposit.",
+   "sameAs": [
+    "https://x.com/Depositscope",
+    "https://www.linkedin.com/company/depositscope"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://depositscope.com/#website",
+   "url": "https://depositscope.com/",
+   "name": "DepositScope",
+   "publisher": {
+    "@id": "https://depositscope.com/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://depositscope.com/#product",
+   "name": "DepositScope",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Blockchain analytics",
+   "operatingSystem": "Web, REST API",
+   "url": "https://depositscope.com/",
+   "publisher": {
+    "@id": "https://depositscope.com/#org"
+   },
+   "description": "Send a wallet address at a user's first deposit and get a verdict in seconds: VIP score, risk flags and gambling footprint across TRON, Ethereum, BNB Chain and Solana. For crypto casinos, exchanges, wallets and prediction markets.",
+   "featureList": [
+    "VIP score from on-chain history",
+    "Bonus-hunter and multi-account flags",
+    "Gambling footprint: which other casinos a wallet plays at",
+    "Withdrawal risk check",
+    "Batch audit of an existing player base",
+    "REST API and webhooks"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Starter",
+     "price": "490",
+     "priceCurrency": "EUR",
+     "url": "https://depositscope.com/pricing.html",
+     "category": "subscription",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "490",
+      "priceCurrency": "EUR",
+      "unitText": "MONTH"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "Growth",
+     "price": "1190",
+     "priceCurrency": "EUR",
+     "url": "https://depositscope.com/pricing.html",
+     "category": "subscription",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "1190",
+      "priceCurrency": "EUR",
+      "unitText": "MONTH"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "Scale",
+     "price": "2990",
+     "priceCurrency": "EUR",
+     "url": "https://depositscope.com/pricing.html",
+     "category": "subscription",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "2990",
+      "priceCurrency": "EUR",
+      "unitText": "MONTH"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://depositscope.com/#page",
+   "url": "https://depositscope.com/",
+   "name": "DepositScope — Know who's behind every crypto deposit",
+   "description": "On-chain wallet intelligence for platforms that take crypto deposits. A user's real value, risk and where else their money goes — from the first deposit, in seconds.",
+   "isPartOf": {
+    "@id": "https://depositscope.com/#website"
+   },
+   "about": {
+    "@id": "https://depositscope.com/#product"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to integrate anything to start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Sign up with a work email and paste wallets into the dashboard — 10 free verdicts, no card. The API and webhooks come later, when you want verdicts inside your own back office."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you collect personal data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We work with public on-chain data. You send a wallet address and, if you like, your own user ID — no names, emails or documents. A user's data is deleted on request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which chains do you cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "TRON, Ethereum, BNB Chain and Solana — stablecoins and native coins. Every verdict lists the networks and assets it was built on, and says plainly what it did not read."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is this different from AML tools?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AML and KYT tools ask whether money is dirty. We answer who the user is: what they are worth, whether they abuse promotions and where else their money goes. We don't replace your KYT — the two work side by side."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How fast is a verdict?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually under 5 seconds from address to verdict, while the deposit is still fresh. A plan limit never blocks a verdict at the moment of a deposit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I try it before paying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. 10 free verdicts on your own wallets in the dashboard — no integration, no card. The API opens with a paid plan."
+     }
+    }
+   ],
+   "@id": "https://depositscope.com/#faq"
+  }
+ ]
+}
+</script>
+<!-- /seo -->
+<link rel="stylesheet" href="/assets/site.css?v=20">
 </head>
 <body>
 
@@ -88,7 +259,7 @@
       <img src="/assets/img/hero-glow.svg" alt="" style="left:484px;top:-80px;width:386px">
     </div>
     <div class="laptop rv" data-d="2">
-      <div class="laptop-frame"><img src="/assets/img/laptop.png" alt=""></div>
+      <div class="laptop-frame"><img src="/assets/img/laptop.webp" alt=""></div>
       <div class="laptop-screen">
         <!-- Справжня сторінка вердикту з кабінету — показовий гаманець «The whale».
              Числа — з продукту станом на 07.12.2026 (core/showcase.py). -->
@@ -177,7 +348,7 @@
 <section class="sec problem" id="problem">
   <div class="hud"><span>[02] What your dashboard sees</span><span></span></div>
   <div class="problem-stage">
-    <img src="/assets/img/problem.jpg" alt="An iceberg: ten identical $100 deposits above the waterline, $1.2M of hidden on-chain value below it" loading="lazy">
+    <img src="/assets/img/problem.webp" alt="An iceberg: ten identical $100 deposits above the waterline, $1.2M of hidden on-chain value below it" loading="lazy">
     <div class="problem-top rv">
       <h2>Ten $100 deposits.</h2>
       <p>On your dashboard every first deposit looks the same.</p>
@@ -383,7 +554,7 @@
         <div class="plan-h"><span class="label">Starter</span></div>
         <div><div class="price"><b>€490</b><span>/ month</span></div><p class="desc">One brand getting started with on-chain intelligence.</p></div>
         <div class="hr"></div>
-        <div class="inc"><b>Every plan includes:</b><div class="rows">
+        <div class="inc"><b>This plan includes:</b><div class="rows">
           <div>New users checked / month<b>300</b></div><div>Users monitored<b>100</b></div>
           <div>Wallet verdict at first deposit<b class="y">✓</b></div><div>Share of wallet &amp; churn alerts<b class="y">✓</b></div><div>REST API, webhooks, Telegram<b class="y">✓</b></div>
         </div></div>
@@ -396,7 +567,7 @@
             <div class="plan-h"><span class="label">Growth</span><span class="pill">More value</span></div>
             <div><div class="price"><b>€1 190</b><span>/ month</span></div><p class="desc">An established platform checking most of its first deposits.</p></div>
             <div class="hr"></div>
-            <div class="inc"><b>Every plan includes:</b><div class="rows">
+            <div class="inc"><b>This plan includes:</b><div class="rows">
               <div>New users checked / month<b>1 500</b></div><div>Users monitored<b>500</b></div>
               <div>Wallet verdict at first deposit<b class="y">✓</b></div><div>Share of wallet &amp; churn alerts<b class="y">✓</b></div><div>REST API, webhooks, Telegram<b class="y">✓</b></div>
             </div></div>
@@ -408,7 +579,7 @@
         <div class="plan-h"><span class="label">Scale</span></div>
         <div><div class="price"><b>€2 990</b><span>/ month</span></div><p class="desc">Thousands of deposits a day, one brand or many.</p></div>
         <div class="hr"></div>
-        <div class="inc"><b>Every plan includes:</b><div class="rows">
+        <div class="inc"><b>This plan includes:</b><div class="rows">
           <div>New users checked / month<b>6 000</b></div><div>Users monitored<b>2 500</b></div>
           <div>Wallet verdict at first deposit<b class="y">✓</b></div><div>Share of wallet &amp; churn alerts<b class="y">✓</b></div><div>REST API, webhooks, Telegram<b class="y">✓</b></div>
         </div></div>
@@ -481,9 +652,9 @@
   <div class="wordmark" aria-hidden="true">DepositScope</div>
 </footer>
 
-<script src="/assets/site.js?v=19" defer></script>
-<script src="/auth.js?v=19"></script>
-<script src="/demo.js?v=19"></script>
+<script src="/assets/site.js?v=20" defer></script>
+<script src="/auth.js?v=20"></script>
+<script src="/demo.js?v=20"></script>
 <!-- Cloudflare Web Analytics: cookieless page-view counter -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "77ed12dc05d649f884541b41f1072e42"}'></script>
 </body>
